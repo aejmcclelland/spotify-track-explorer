@@ -1,0 +1,5 @@
+---
+type: specs.openrewrite.org/v1beta/recipe
+name: com.amcclelland.UpgradeToJava21
+recipeList:
+  - org.openrewrite.java.migrate.UpgradeToJava21

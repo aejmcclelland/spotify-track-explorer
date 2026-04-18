@@ -31,6 +31,7 @@ Built to showcase clean OOP design, API integration, and AWS deployment skills.
 
 ### Backend (Spring Boot)
 ```bash
+docker compose up -d db
 cd ste-server
 ./mvnw spring-boot:run
 # or: mvn spring-boot:run
